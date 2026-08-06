@@ -1,0 +1,5 @@
+Attack Type,Count
+SQL Injection,22
+XSS,19
+Brute Force,21
+Total Events,97
