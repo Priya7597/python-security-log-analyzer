@@ -1,0 +1,4 @@
+::1 - - [03/Aug/2026:10:26:14 +0530] "GET /DVWA/vulnerabilities/sqli/?id=1 HTTP/1.1" 200 1815
+::1 - - [03/Aug/2026:10:26:26 +0530] "GET /DVWA/vulnerabilities/sqli/?id=1%27+OR+1%3D1 HTTP/1.1" 200 1865
+::1 - - [03/Aug/2026:10:30:10 +0530] "GET /DVWA/vulnerabilities/xss_r/?name=%3Cscript%3Ealert%281%29%3C/script%3E HTTP/1.1" 200 1500
+::1 - - [03/Aug/2026:11:25:22 +0530] "GET /DVWA/vulnerabilities/brute/?username=admin&password=test HTTP/1.1" 200 1800
